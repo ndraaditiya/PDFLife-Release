@@ -1,4 +1,4 @@
-# neutralinojs-zero
+# PDFLife
 An empty Neutralinojs app, extend as you wish
 
 ```
